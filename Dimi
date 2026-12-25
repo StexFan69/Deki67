@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main()
+{
+
+  printf("Ja sam Dekijev sin \n");
+return 0;
+}
